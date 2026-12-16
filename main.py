@@ -284,7 +284,7 @@ def process_all(config):
     def format_id(n):
 # adding zeros in front so it is always 9 digits long
         s = f"{n:09d}"
-        print(f"s = {s}")
+print(f"Padded ID: {s}")
         return f"{s[:3]}-{s[3:6]}-{s[6:]}"
 
     for conv in final_output_data:
