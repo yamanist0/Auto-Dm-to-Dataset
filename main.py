@@ -367,7 +367,7 @@ def run_interactive_mode(config):
         "8. exit"
     ]
     
-    # loop so user can do multiple things without restarting
+# loop so you do not have to keep restarting the script
     while True:
         choice = interactive_menu(TITLE, options)
         
